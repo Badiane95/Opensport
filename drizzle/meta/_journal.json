@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1770806973913,
+      "tag": "0000_overjoyed_warbound",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1770807126130,
+      "tag": "0001_mushy_echo",
+      "breakpoints": true
+    }
+  ]
+}
